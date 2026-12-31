@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "version": "1.2.2",
+  "channel": "stable",
+  "publishedAt": "2026-11-12T19:40:48.528Z",
+  "notesUrl": "https://palmsale-downloads.fsn1.your-objectstorage.com/v1.2.2/RELEASE-NOTES.md",
+  "notes": [
+    "Linux AppImage installs now update in place: the updater offers the AppImage",
+    "that matches the running package and restarts into it, instead of a `.deb`",
+    "that had to be installed by hand.",
+    "The updater picks the artifact that matches how the app was installed",
+    "(`.exe`, `.msi`, `.dmg`, `.deb`, `.rpm`, `.AppImage`).",
+    "Everything from 1.2.1 is included: business profiles, direct Stripe Checkout,",
+    "one-machine licence activation and update notifications."
+  ],
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://palmsale-downloads.fsn1.your-objectstorage.com/v1.2.2/PalmSale%20POS-1.2.2-x64.AppImage",
+      "sha256": "62c6286625878568bb3ae105e0b6ab146baa1144d8a4d013e67dfb4067a4a46c",
+      "size": 321722872,
+      "apply": "restart",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    "linux-x64-deb": {
+      "url": "https://palmsale-downloads.fsn1.your-objectstorage.com/v1.2.2/palmsale-pos_1.2.2_amd64.deb",
+      "sha256": "a36989918f3acfaffea2306a99424512e33ffd2bfc9a6c12b468c3532446aa45",
+      "size": 249756102,
+      "apply": "manual",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    "linux-x64-zip": {
+      "url": "https://palmsale-downloads.fsn1.your-objectstorage.com/v1.2.2/PalmSale%20POS-linux-x64-1.2.2.zip",
+      "sha256": "5fa1a2bc3b1eb293cbc4de2e4ee2e1eddd51e6123a324629b9fb4c46828724ce",
+      "size": 333472783,
+      "apply": "manual",
+      "platform": "linux",
+      "arch": "x64"
+    }
+  }
+}

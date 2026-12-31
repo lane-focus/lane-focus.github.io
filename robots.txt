@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /portal
+
+Sitemap: https://salepalm.com/sitemap.xml
